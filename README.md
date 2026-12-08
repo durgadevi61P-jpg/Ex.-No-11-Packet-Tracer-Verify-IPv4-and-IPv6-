@@ -1,5 +1,5 @@
 # Ex. No: 11 – Packet Tracer: Verify IPv4 and IPv6 Addressing
-# Date: ___________
+# Date: 08/12/2026
 ________________________________________<br>
 # Objective
 To configure, verify, and test dual-stack (IPv4 and IPv6) addressing on a Cisco Packet Tracer network topology.<br>
@@ -15,7 +15,8 @@ ________________________________________<br>
 • Copper straight-through and Serial DCE/DTE cables<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1–R2–R3 in series and PCs connected to edge routers.)<br>
+<img width="1920" height="1200" alt="Screenshot (412)" src="https://github.com/user-attachments/assets/6be0c860-4ce4-47f8-927f-da3477a26b74" />
+
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IPv4 Address / Subnet Mask	IPv6 Address / Prefix	Default Gateway<br>
@@ -67,8 +68,13 @@ ________________________________________<br>
 ________________________________________
 # Output (Attach Screenshots)
 • ipconfig /all and ipv6config /all output for both PCs.<br>
+<img width="1920" height="1200" alt="Screenshot (413)" src="https://github.com/user-attachments/assets/e64ae21b-0b02-4eaf-904f-38df1dd310b1" />
 • Ping results for IPv4 and IPv6.<br>
+<img width="1920" height="1200" alt="Screenshot (414)" src="https://github.com/user-attachments/assets/3770aa7c-adaf-4a1c-886f-70638b725d34" />
 • Traceroute results showing intermediate hops.<br>
+<img width="1920" height="1200" alt="Screenshot (415)" src="https://github.com/user-attachments/assets/563f09db-112c-48e8-87f0-60a90607e438" />
+<img width="1920" height="1200" alt="Screenshot (416)" src="https://github.com/user-attachments/assets/51b0227d-2090-4c7c-86a6-bfe34aa384c2" />
+
 ________________________________________
 # Result
 The dual-stack IPv4 and IPv6 addressing scheme was successfully verified. Both addressing types achieved full connectivity between PC1 and PC2 through multiple routers, confirming correct configuration and routing.
